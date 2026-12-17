@@ -783,18 +783,29 @@ PRODUCT_PACKAGES += \
     lib-imsvt \
     lib-imsvtextutils \
     lib-imsvtutils \
+    libcamera_algoup_jni.xiaomi \
+    libcamera_mianode_jni.xiaomi \
     libdiag_system \
+    libdoc_photo \
+    libdoc_photo_c++_shared \
     libdpmctmgr \
     libdpmfdmgr \
     libdpmframework \
     libdpmtcm \
     libfm-hci \
+    libgallery_arcsoft_dualcam_refocus \
+    libgallery_arcsoft_portrait_lighting \
+    libgallery_arcsoft_portrait_lighting_c \
+    libgallery_mpbase \
     libimscamera_jni \
     libimsmedia_jni \
+    libmibokeh_gallery \
     libmmosal \
     libmmparser_lite \
     libmmrtpdecoder \
     libmmrtpencoder \
+    librefocus \
+    librefocus_mibokeh \
     libwfdavenhancements \
     libwfdclient \
     libwfdcommonutils \
@@ -825,6 +836,8 @@ PRODUCT_PACKAGES += \
     TimeService \
     PowerOffAlarm \
     QtiTelephonyService \
+    MiuiCamera \
+    MiuiExtraPhoto \
     WfdService \
     dpmserviceapp \
     ims \
@@ -834,6 +847,7 @@ PRODUCT_PACKAGES += \
     audiosphere \
     com.qti.dpmframework \
     dpmapi \
+    miui-gson \
     qcrilhook \
     qti-telephony-common \
     manifest_android.hardware.drm@1.3-service.widevine.xml \
@@ -887,8 +901,19 @@ PRODUCT_PACKAGES += \
     wfdservice
 
 PRODUCT_PACKAGES += \
+    system_ext_priv-app_MiuiCamera_lib_arm64_libcamera_algoup_jni_xiaomi_so \
+    system_ext_priv-app_MiuiCamera_lib_arm64_libcamera_mianode_jni_xiaomi_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_libdoc_photo_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_libdoc_photo_c++_shared_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_libgallery_arcsoft_dualcam_refocus_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_libgallery_arcsoft_portrait_lighting_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_libgallery_arcsoft_portrait_lighting_c_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_libgallery_mpbase_so \
     system_ext_priv-app_ims_lib_arm64_libimscamera_jni_so \
     system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_libmibokeh_gallery_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_librefocus_so \
+    system_ext_priv-app_MiuiExtraPhoto_lib_arm64_librefocus_mibokeh_so \
     system_ext_priv-app_WfdService_lib_arm64_libwfdnative_so \
     vendor_lib_libEGL_adreno_so \
     vendor_lib_libGLESv2_adreno_so \
